@@ -4,3 +4,22 @@ scripts/vendor
 .worktrees
 .superpowers
 .playwright-mcp
+
+# Local logs, caches and build metadata
+*.log
+/coverage/
+/.cache/
+.vite/
+vite.config.*.timestamp-*
+*.tsbuildinfo
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local environment and generated exports
+.env
+.env.*
+!.env.example
+/Outputs/**
+!/Outputs/**/
+!/Outputs/**/Inputs/**
